@@ -1,2 +1,2 @@
 Welcome to the notas-investigacion-reproducible wiki!
-/Users/admin/Desktop/ZiemannEtAlFig1-2.png
+![m](https://geoprocesamiento-2020i.github.io/laboratorio-01-markdown/ZiemannEtAlFig1.png)
